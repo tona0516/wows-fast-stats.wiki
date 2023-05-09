@@ -1,3 +1,13 @@
+# 戦闘開始してもデータが表示されない
+戦闘開始時に生成されるリプレイファイルがインストールフォルダの所定の場所に生成されていない可能性があります。  
+このアプリでは`<World of Warshipsインストールフォルダ>/replays/tempArenaInfo.json`の生成時にその情報を利用してデータ取得を行っているため、そのファイルが存在しなければ非戦闘状態とみなします。
+
+以下の観点でご確認ください。
+- World of Warshipsインストールフォルダが間違っていないか
+- 戦闘開始時に`<World of Warshipsインストールフォルダ>/replays/tempArenaInfo.json`が生成されているか
+- 過去の`preferences.xml`の修正が影響を及ぼしていないか
+  - 参考: [[How to] UPDATE 0.8.3以降のリプレイの設定等について - 一般的なディスカッション - World of Warships Official Asia Forums](https://forum.worldofwarships.asia/topic/34195-how-to-update-083%E4%BB%A5%E9%99%8D%E3%81%AE%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4%E3%81%AE%E8%A8%AD%E5%AE%9A%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/)
+
 # プレイヤーの配色について
 [WoWS Stats & Numbers - Personal Rating](https://asia.wows-numbers.com/personal/rating)に基づいています。  
 このアプリでは以下のような配色となっています。
