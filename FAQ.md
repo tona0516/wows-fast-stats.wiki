@@ -1,13 +1,13 @@
 # 戦闘開始してもデータが表示されない
 戦闘開始時に生成されるリプレイファイルがインストールフォルダの所定の場所に生成されていない可能性があります。  
-このアプリでは`<World of Warshipsインストールフォルダ>/replays/tempArenaInfo.json`の生成時にその情報を利用してデータ取得を行っているため、そのファイルが存在しなければ非戦闘状態とみなします。
+このアプリでは戦闘開始時に生成される`tempArenaInfo.json`を元にWargamig APIでデータ取得をしているため、そのファイルが存在しなければ非戦闘状態とみなします。
 
 以下の観点でご確認ください。
 
 - World of Warshipsインストールフォルダが間違っていないか
 - 戦闘開始時に`<World of Warshipsインストールフォルダ>/replays/tempArenaInfo.json`が生成されているか
-- 過去の`preferences.xml`の修正が影響を及ぼしていないか
-  - 参考: [[How to] UPDATE 0.8.3以降のリプレイの設定等について - 一般的なディスカッション - World of Warships Official Asia Forums](https://forum.worldofwarships.asia/topic/34195-how-to-update-083%E4%BB%A5%E9%99%8D%E3%81%AE%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4%E3%81%AE%E8%A8%AD%E5%AE%9A%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/)
+  - 過去の`preferences.xml`の修正が影響を及ぼしている可能性があります。
+    - 参考: [[How to] UPDATE 0.8.3以降のリプレイの設定等について - 一般的なディスカッション - World of Warships Official Asia Forums](https://forum.worldofwarships.asia/topic/34195-how-to-update-083%E4%BB%A5%E9%99%8D%E3%81%AE%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4%E3%81%AE%E8%A8%AD%E5%AE%9A%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/)
 - ASIAサーバ以外でプレイしている
   - 要望があればEUやNAに対応します
 
@@ -31,7 +31,7 @@
 チェックのON/OFF時にチーム平均の再計算を行います。
 
 ## ユースケース
-- 自分を除いたチーム平均を知りたい
+- 特定のプレイヤーを除いた除いたチーム平均を知りたい
 
 ## 詳細
 - ON/OFF情報はアプリ終了時まで保持されます
