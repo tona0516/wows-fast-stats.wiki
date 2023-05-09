@@ -9,7 +9,7 @@
 - 過去の`preferences.xml`の修正が影響を及ぼしていないか
   - 参考: [[How to] UPDATE 0.8.3以降のリプレイの設定等について - 一般的なディスカッション - World of Warships Official Asia Forums](https://forum.worldofwarships.asia/topic/34195-how-to-update-083%E4%BB%A5%E9%99%8D%E3%81%AE%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4%E3%81%AE%E8%A8%AD%E5%AE%9A%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/)
 - ASIAサーバ以外でプレイしている
-  - 現在ASIAサーバのみ対応しています。要望があればEUやNAに対応します
+  - 要望があればEUやNAに対応します
 
 # プレイヤーの配色について
 [WoWS Stats & Numbers - Personal Rating](https://asia.wows-numbers.com/personal/rating)に基づいています。  
