@@ -17,14 +17,14 @@
 
 | スキル        | レンジ      | 色                                                      | 
 | ------------- | ----------- | ------------------------------------------------------- | 
-| bad           | 0 ~ 750     | ![a41200](https://placehold.co/15x15/a41200/a41200.png) | 
-| below-average | 750 ~ 1100  | ![a34a02](https://placehold.co/15x15/a34a02/a34a02.png) | 
-| average       | 1100 ~ 1350 | ![a38204](https://placehold.co/15x15/a38204/a38204.png) | 
-| good          | 1350 ~ 1550 | ![518517](https://placehold.co/15x15/518517/518517.png) | 
-| very-good     | 1550 ~ 1750 | ![2f6f41](https://placehold.co/15x15/2f6f41/2f6f41.png) | 
-| great         | 1750 ~ 2100 | ![04436d](https://placehold.co/15x15/04436d/04436d.png) | 
-| unicum        | 2100 ~ 2450 | ![232166](https://placehold.co/15x15/232166/232166.png) | 
-| super-unicum  | 2450 ~ 9999 | ![531460](https://placehold.co/15x15/531460/531460.png) | 
+| Bad           | 0 ~ 750     | ![a41200](https://placehold.co/15x15/a41200/a41200.png) | 
+| Below Average | 750 ~ 1100  | ![a34a02](https://placehold.co/15x15/a34a02/a34a02.png) | 
+| Average       | 1100 ~ 1350 | ![a38204](https://placehold.co/15x15/a38204/a38204.png) | 
+| Good          | 1350 ~ 1550 | ![518517](https://placehold.co/15x15/518517/518517.png) | 
+| very Good     | 1550 ~ 1750 | ![2f6f41](https://placehold.co/15x15/2f6f41/2f6f41.png) | 
+| Great         | 1750 ~ 2100 | ![04436d](https://placehold.co/15x15/04436d/04436d.png) | 
+| Unicum        | 2100 ~ 2450 | ![232166](https://placehold.co/15x15/232166/232166.png) | 
+| Super Unicum  | 2450 ~ 9999 | ![531460](https://placehold.co/15x15/531460/531460.png) | 
 
 # プレイヤー名の隣のチェックボックスについて
 そのプレイヤーの成績をチーム平均算出に含めるかどうかを表しています。  
