@@ -1,26 +1,23 @@
 # Requirements
-- OS
-  - macOS >= 13.4
-- Tool
-  - make >= 3.81
-  - go >= 1.20
-  - npm >= 8.19.2
+- go >= 1.20
+- npm >= 8.19.2
+- [Mage](https://magefile.org/) (for task runnner)
 
 # Run locally
 ```
 $ git clone git@github.com:tona0516/wows-fast-stats.git && cd wows-fast-stats/
-$ make setup
-$ make
+$ mage setup
+$ mage
 ```
 
 # Run test
 ```
-$ make test
+$ mage test
 ```
 
 # Build executable
 ```
-$ make build
+$ mage build
 $ ls build/bin
 wows-fast-stats-0.3.0.exe*
 ```
