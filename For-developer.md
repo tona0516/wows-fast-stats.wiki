@@ -1,23 +1,25 @@
 # Requirements
 - go >= 1.20
 - npm >= 8.19.2
-- [Mage](https://magefile.org/) (for task runnner)
+
+
 
 # Run locally
 ```
 $ git clone git@github.com:tona0516/wows-fast-stats.git && cd wows-fast-stats/
-$ mage setup
-$ mage
+$ npm ci
+$ npm run devtool setup
+$ npm tun devtool dev
 ```
 
 # Run test
 ```
-$ mage test
+$ npm run devtool test
 ```
 
 # Build executable
 ```
-$ mage build
+$ npm run devtool build
 $ ls build/bin
-wows-fast-stats-0.3.0.exe*
+wows-fast-stats-0.11.1.exe* # created windows binary with latest version.
 ```
